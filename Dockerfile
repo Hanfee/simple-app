@@ -2,7 +2,7 @@
 FROM python:3.11-slim
 
 # 设置工作目录
-WORKDIR /run/simple-server
+WORKDIR /run/simple-app
 
 # 拷贝依赖文件并安装依赖
 COPY requirements.txt .
