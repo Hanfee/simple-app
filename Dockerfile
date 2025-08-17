@@ -5,7 +5,7 @@ FROM python:3.11-slim
 WORKDIR /run/simple-app
 
 # 拷贝依赖文件并安装依赖
-COPY requirements.txt .
+COPY app/requirements.txt .
 
 RUN pip install --no-cache-dir -r requirements.txt
 

@@ -1,0 +1,22 @@
+version: "3.8"
+
+services:
+  backend:
+#    image: myregistry.example.com/myproject/backend:latest  # 自定义镜像地址
+    image: backend:v1.0
+    container_name: backend
+    ports:
+      - "8008:8008"
+    environment:
+      - FLASK_ENV=production
+    restart: unless-stopped
+
+  frontend:
+#    image: myregistry.example.com/myproject/frontend:latest  # 自定义镜像地址
+    image: web:v1.0
+    container_name: frontend
+    ports:
+      - "80:80"
+    depends_on:
+      - backend
+    restart: unless-stopped
