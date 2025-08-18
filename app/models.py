@@ -2,7 +2,7 @@
 
 from sqlalchemy import Column, Integer, String, DateTime
 
-from .db import Base
+from db import Base
 
 
 class User(Base):

@@ -19,8 +19,8 @@ from fastapi.middleware.cors import CORSMiddleware
 from pydantic import BaseModel
 from sqlalchemy.orm import Session
 
-from .db import SessionLocal
-from .models import User
+from db import SessionLocal
+from models import User
 
 app = FastAPI()
 
