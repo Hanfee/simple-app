@@ -7,8 +7,9 @@ WORKDIR /app
 # 拷贝依赖文件并安装
 COPY requirements.txt .
 RUN pip install --upgrade pip \
-    && pip install --no-cache-dir -i https://mirrors.aliyun.com/pypi/simple/ \
-       --trusted-host mirrors.aliyun.com -r requirements.txt
+#    && pip install --no-cache-dir -i https://mirrors.aliyun.com/pypi/simple/ \
+#       --trusted-host mirrors.aliyun.com -r requirements.txt
+&& pip install --no-cache-dir -r requirements.txt
 
 # 拷贝整个应用代码
 COPY . .
